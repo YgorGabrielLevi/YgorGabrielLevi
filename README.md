@@ -12,6 +12,6 @@ Hoje trabalho com atendimento ao cliente e gestão de ordens de serviço, e uso 
 
 **Projetos em destaque**
 - [**ZipZap**](https://github.com/YgorGabrielLevi/zipzap-bot): bot de jogos e figurinhas para grupos de WhatsApp, com assinatura via Pix (Node.js, Baileys, Mercado Pago).
-- [**Gerador de vídeos curtos**](https://github.com/YgorGabrielLevi/V-deos-tiktok): scripts em Python que montam vídeos verticais de forma automática.
+- [**Gerador de vídeos curtos**](https://github.com/YgorGabrielLevi/gerador-videos-tiktok): scripts em Python que montam vídeos verticais de forma automática.
 
 📍 Rio de Janeiro, RJ
